@@ -48,6 +48,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/TrackedFaceArray.msg"
   "msg/RecognisedFace.msg"
   "msg/RecognisedFaceArray.msg"
+  "msg/UwbRanges.msg"
   DEPENDENCIES
     std_msgs
     sensor_msgs

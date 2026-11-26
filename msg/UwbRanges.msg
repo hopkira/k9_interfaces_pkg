@@ -1,14 +1,7 @@
-# Three synchronised UWB measurements
+# One shared UWB block; receipt timestamp of its first notification.
+# Arrays have equal lengths. NaN means failed/missing; never carry ranges forward.
 std_msgs/Header header
-
-# Shared ranging block identifier
 uint32 block_index
-
-# Synchronisation generation, reset detection
 uint32 sync_epoch
-
-# Anchor distances in metres
-float64 nose_m
-float64 tail_m
-float64 side_m
-
+string[] responder_ids
+float64[] ranges_m
